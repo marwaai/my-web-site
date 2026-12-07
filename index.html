@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Brain Door — AI Course Academy | كورسات Python والذكاء الاصطناعي والأوتوميشن</title>
+<meta name="description" id="pageDesc" content="Brain Door — AI Course Academy مع مروة محمود: ابدأ من الصفر مع Python في الذكاء الاصطناعي للكبار، وبايثون للأطفال، والأوتوميشن العملي مع مشروعات حقيقية.">
+
+<!-- أيقونة الموقع: ضعي ملف logo.png في نفس المجلد مع هذا الملف -->
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+
+<!-- وسوم المعاينة عند مشاركة الرابط على واتساب وفيسبوك -->
+<!-- بعد النشر: استبدلي logo.png في og:image برابط كامل، مثل https://braindoor.netlify.app/logo.png -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brain Door — AI Course Academy">
+<meta property="og:title" content="Brain Door — AI Course Academy | Python, AI & Automation">
+<meta property="og:description" content="كورسات Python والذكاء الاصطناعي والأوتوميشن للكبار والأطفال مع مروة محمود — من الصفر لمشروعات حقيقية.">
+<meta property="og:image" content="logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4338ca">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,Arial,sans-serif;line-height:1.85;color:#1e293b;background:linear-gradient(180deg,#f8fafc 0%,#eef2ff 50%,#faf5ff 100%);min-height:100vh}
+header{background:linear-gradient(135deg,#4338ca 0%,#7c3aed 55%,#db2777 100%);background-size:200% 200%;animation:gradientShift 10s ease infinite;color:#fff;text-align:center;padding:64px 20px 72px;position:relative;box-shadow:0 12px 30px rgba(79,70,229,.22)}
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.top-bar{max-width:1040px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-logo{width:48px;height:48px;border-radius:50%;background:#fff;object-fit:contain;padding:3px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.brand-pill{background:rgba(255,255,255,0.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.35);padding:8px 18px;border-radius:999px;font-weight:bold;font-size:.98rem;letter-spacing:.2px}
+.lang-btn{background:rgba(255,255,255,0.18);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,0.5);padding:8px 18px;border-radius:999px;cursor:pointer;font-weight:bold;font-size:.95rem;transition:transform .2s ease,background .2s ease}
+.lang-btn:hover{background:rgba(255,255,255,0.3);transform:translateY(-2px)}
+.hero-logo{width:120px;height:120px;border-radius:50%;background:#fff;object-fit:contain;padding:6px;margin:0 auto 18px;display:block;box-shadow:0 10px 28px rgba(0,0,0,.22)}
+header h1{font-size:2.1rem;margin-bottom:14px;text-shadow:0 2px 10px rgba(0,0,0,.18)}
+header p{font-size:1.12rem;max-width:760px;margin:0 auto 28px;opacity:.97}
+.cta-group{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#0f172a;padding:14px 34px;border-radius:999px;text-decoration:none;font-weight:bold;font-size:1.08rem;box-shadow:0 8px 20px rgba(245,158,11,.35);transition:transform .22s ease,box-shadow .22s ease;border:none;cursor:pointer}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 26px rgba(245,158,11,.48)}
+.btn-secondary{background:rgba(255,255,255,0.16);color:#fff;border:1px solid rgba(255,255,255,0.55);padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:bold;font-size:1rem;cursor:pointer;transition:transform .2s ease,background .2s ease}
+.btn-secondary:hover{background:rgba(255,255,255,0.28);transform:translateY(-2px)}
+section{max-width:1040px;margin:0 auto;padding:42px 20px}
+h2{color:#3730a3;margin-bottom:20px;font-size:1.6rem;display:flex;align-items:center;gap:10px}
+html[dir="rtl"] h2{border-right:5px solid #7c3aed;padding-right:14px}
+html[dir="ltr"] h2{border-left:5px solid #7c3aed;padding-left:14px}
+.card{background:#fff;border-radius:18px;padding:28px;margin-bottom:24px;box-shadow:0 8px 24px rgba(15,23,42,.06);border:1px solid rgba(124,58,237,.1);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(79,70,229,.12)}
+.badge{display:inline-block;background:linear-gradient(135deg,#ede9fe,#fce7f3);color:#6d28d9;font-size:.85rem;font-weight:bold;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.card h3{color:#6d28d9;margin:16px 0 8px;font-size:1.18rem}
+.card h3:first-child{margin-top:0}
+html[dir="rtl"] .card ul{padding-right:22px;margin:8px 0}
+html[dir="ltr"] .card ul{padding-left:22px;margin:8px 0}
+.card li{margin-bottom:6px}
+.card li strong{color:#312e81}
+.price{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;padding:8px 18px;border-radius:999px;display:inline-block;font-weight:bold;margin-top:14px;font-size:.98rem;box-shadow:0 4px 12px rgba(79,70,229,.25)}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:16px}
+.track{background:linear-gradient(180deg,#f5f3ff 0%,#fdf4ff 100%);border-radius:14px;padding:18px;border:1px solid #ddd6fe;transition:transform .2s ease,border-color .2s ease}
+.track:hover{transform:translateY(-3px);border-color:#8b5cf6}
+.track h3{color:#5b21b6;margin-top:0}
+.note{background:#fffbeb;padding:14px 18px;border-radius:10px;margin-top:16px;font-size:.95rem;color:#78350f}
+html[dir="rtl"] .note{border-right:4px solid #f59e0b}
+html[dir="ltr"] .note{border-left:4px solid #f59e0b}
+.yt-box{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(135deg,#eef2ff 0%,#fdf2f8 100%);border:1px solid #ddd6fe;border-radius:16px;padding:22px}
+.yt-link{display:inline-block;background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:bold;transition:transform .2s ease}
+.yt-link:hover{transform:translateY(-2px)}
+footer{background:#0f172a;color:#fff;text-align:center;padding:38px 20px;margin-top:20px}
+footer p{font-size:1.05rem}
+footer a{color:#fbbf24;text-decoration:none;font-weight:bold}
+footer a:hover{text-decoration:underline}
+.footer-logo{width:64px;height:64px;border-radius:50%;background:#fff;object-fit:contain;padding:4px;margin:0 auto 14px;display:block}
+.copy-btn{background:#1e293b;color:#fbbf24;border:1px solid #fbbf24;padding:6px 14px;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:bold;margin:0 6px}
+.copy-btn:hover{background:#334155}
+@media (max-width:600px){
+  header h1{font-size:1.6rem}
+  .card{padding:20px}
+  .hero-logo{width:96px;height:96px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="brand">
+      <img class="brand-logo" src="logo.png" alt="Brain Door logo" onerror="this.style.display='none'">
+      <span class="brand-pill" id="brandName">Brain Door — AI Course Academy</span>
+    </div>
+    <button type="button" class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+  </div>
+  <img class="hero-logo" src="logo.png" alt="Brain Door — AI Course Academy" onerror="this.style.display='none'">
+  <h1 id="heroTitle">ابدأ من الصفر بالـ Python في البرمجة والذكاء الاصطناعي والأوتوميشن</h1>
+  <p id="heroDesc">كل المسارات تبدأ من الأساسيات خطوة بخطوة: برمجة Python والذكاء الاصطناعي للكبار، بايثون ممتع للأطفال، وأوتوميشن عملي مع مشروعات حقيقية وPortfolio على GitHub.</p>
+  <div class="cta-group">
+    <a class="btn" id="heroCta" href="https://wa.me/201112910029" target="_blank" rel="noopener noreferrer">تواصل معنا عبر واتساب</a>
+    <a class="btn-secondary" id="heroCall" href="tel:+201112910029">اتصل الآن</a>
+  </div>
+</header>
+
+<section id="about-instructor">
+  <h2 id="aboutHeading">عن المدربة وأكاديمية Brain Door</h2>
+  <div class="card">
+    <span class="badge" id="aboutBadge">مروة محمود</span>
+    <h3 id="aboutSub">مهندسة ذكاء اصطناعي واتصالات ومدربة ومختبرة جودة برمجيات (QA)</h3>
+    <p id="aboutText">تقدم <strong>Brain Door — AI Course Academy</strong> مسارات عملية منظمة بإشراف <strong>مروة محمود</strong>، مهندسة الذكاء الاصطناعي والاتصالات، ذات خبرة عملية في بناء تطبيقات الذكاء الاصطناعي وأنظمة RAG، وتطوير الباك إند، واختبار الجودة البرمجية (QA)، وتدريس البرمجة وعلوم البيانات والذكاء الاصطناعي للكبار والأطفال.</p>
+  </div>
+</section>
+
+<section id="python-start">
+  <h2 id="pyStartHeading">البداية من الصفر: تعلم البرمجة بلغة Python</h2>
+  <div class="card">
+    <span class="badge" id="pyStartBadge">نقطة الانطلاق المشتركة</span>
+    <h3 id="pyStartSub">تأسيس حقيقي يفتح لك كل المسارات</h3>
+    <p id="pyStartIntro">سواء هدفك الذكاء الاصطناعي أو الأوتوميشن أو بناء مشاريع برمجية، البداية الحقيقية بتكون بفهم أساسيات الكمبيوتر والبرمجة بلغة Python من الصفر وبأسلوب عملي بسيط.</p>
+    <ul id="pyStartList">
+      <li><strong>أساسيات الكمبيوتر والملفات:</strong> تنظيم الملفات، سطر الأوامر، وفهم بيئة العمل البرمجية.</li>
+      <li><strong>أساسيات Python:</strong> المتغيرات، أنواع البيانات، الشروط، الحلقات التكرارية، الدوال، والقوائم والقواميس.</li>
+      <li><strong>التفكير المنطقي وحل المشكلات:</strong> كتابة كود نظيف وتقسيم المسائل لخطوات عملية.</li>
+      <li><strong>مقدمة في Git & GitHub:</strong> حفظ الكود، تتبع التعديلات، وبناء أول معرض أعمال برمجي.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="ai1">
+  <h2 id="ai1Heading">كورس Python والذكاء الاصطناعي للكبار - المستوى الأول</h2>
+  <div class="card">
+    <span class="badge" id="ai1Badge">من الصفر للمشروعات</span>
+    <h3 id="ai1Sub">From Zero to AI Projects</h3>
+    <p id="ai1Intro">مسار متكامل يبدأ من أساسيات Python وصولًا لبناء مشروعات Data Analysis وMachine Learning وDeep Learning وتوثيقها على GitHub.</p>
+    <h3 id="ai1GoalsTitle">أهداف المستوى</h3>
+    <ul id="ai1GoalsList">
+      <li>تأسيس قوي في البرمجة بلغة Python من الصفر.</li>
+      <li>فهم أساسيات تحليل البيانات وتعلم الآلة والشبكات العصبية.</li>
+      <li>تنفيذ مشروعات عملية ورفعها على GitHub مع ملف README واضح لكل مشروع.</li>
+      <li>الاستعداد للتخصص المتقدم أو التقديم على فرص التدريب والعمل.</li>
+    </ul>
+    <h3 id="ai1ContentTitle">المحتوى الدراسي</h3>
+    <ul id="ai1ContentList">
+      <li><strong>الشهر الأول - Python & Problem Solving:</strong> أساسيات الكمبيوتر وPython، الشروط والتكرار، الدوال والهياكل الأساسية، ومشروع Python عملي.</li>
+      <li><strong>الشهر الثاني - Data Analysis & Machine Learning:</strong> تنظيف البيانات وتحليلها وتصورها، أساسيات ML، أشهر الخوارزميات وتقييمها، ومشروع بيانات حقيقية.</li>
+      <li><strong>الشهر الثالث - Deep Learning & Neural Networks:</strong> الشبكات العصبية (ANN)، تدريب النماذج وتحسينها، مقدمة في CNN، ومشروع Deep Learning.</li>
+      <li><strong>الشهر الرابع (عند الحاجة) - Advanced Deep Learning:</strong> السلاسل الزمنية والبيانات المتتابعة، RNN وLSTM، مشروع تنبؤ، واستكمال بورتفوليو GitHub.</li>
+    </ul>
+    <p id="ai1Duration"><strong>المدة:</strong> من 3 إلى 4 شهور حسب وتيرة التطبيق العملي.</p>
+    <div class="price" id="ai1Price">1500 جنيه مصري شهريًا</div>
+    <div class="note" id="ai1Note">إتمام المستوى لا يضمن الحصول على وظيفة؛ الهدف هو بناء أساس تقني متين ومشروعات حقيقية تساعدك على التقديم على فرص التدريب والعمل.</div>
+  </div>
+</section>
+
+<section id="ai2">
+  <h2 id="ai2Heading">كورس الذكاء الاصطناعي للكبار - المستوى الثاني (التخصص)</h2>
+  <div class="card">
+    <span class="badge" id="ai2Badge">تخصص متقدم</span>
+    <p id="ai2Intro">بعد إتمام المستوى الأول، تختار تخصصًا من ثلاثة مسارات لبناء مشروعات أعمق في مجالك المفضل.</p>
+    <div class="tracks">
+      <div class="track">
+        <h3 id="trackNlpTitle">NLP - معالجة اللغة</h3>
+        <ul id="trackNlpList">
+          <li>Naive Bayes</li>
+          <li>Transformers</li>
+          <li>LLMs</li>
+          <li>RAG</li>
+        </ul>
+      </div>
+      <div class="track">
+        <h3 id="trackMlTitle">Machine Learning</h3>
+        <ul id="trackMlList">
+          <li>Naive Bayes</li>
+          <li>ARIMA</li>
+          <li>SVM</li>
+          <li>خوارزميات متقدمة وتقييم متعمق</li>
+        </ul>
+      </div>
+      <div class="track">
+        <h3 id="trackCvTitle">Computer Vision - الرؤية الحاسوبية</h3>
+        <ul id="trackCvList">
+          <li>CNN المتقدمة</li>
+          <li>U-Net</li>
+          <li>VGG</li>
+          <li>LeNet</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:14px" id="ai2Duration"><strong>المدة:</strong> 3 شهور.</p>
+    <div class="price" id="ai2Price">1500 جنيه مصري شهريًا</div>
+  </div>
+</section>
+
+<section id="kids">
+  <h2 id="kidsHeading">بايثون للأطفال (من 8 إلى 12+ سنة)</h2>
+  <div class="card">
+    <span class="badge" id="kidsBadge">تعلم باللعب والإبداع</span>
+    <p id="kidsIntro">رحلة برمجية ممتعة وتفاعلية تبدأ من الصفر وتناسب عمر الطفل وسرعة استيعابه، وتعتمد على اللعب والتجربة والابتكار.</p>
+    <h3 id="kidsDetailTitle">تفاصيل المسار</h3>
+    <ul id="kidsList">
+      <li><strong>أساسيات استخدام الكمبيوتر:</strong> التعامل السليم مع الجهاز والملفات واللوحة والفأرة وبناء عادات رقمية جيدة.</li>
+      <li><strong>مفاهيم Python الممتعة:</strong> الأوامر، المتغيرات، الشروط، والتكرار بأمثلة قريبة من خيال الطفل.</li>
+      <li><strong>الرسم والبرمجة بمكتبة Turtle:</strong> رسم أشكال هندسية وأنماط فنية ملونة بالكود خطوة بخطوة.</li>
+      <li><strong>مقدمة في ألعاب Pygame:</strong> تحريك العناصر، التحكم، وإضافة منطق بسيط للألعاب.</li>
+      <li><strong>أساسيات HTML والمشروع النهائي:</strong> فهم بناء صفحات الويب وتنفيذ مشروع نهائي يجمع بين Python وHTML.</li>
+    </ul>
+    <p id="kidsDuration"><strong>المدة:</strong> 3 شهور.</p>
+    <div class="price" id="kidsPrice">1500 جنيه مصري شهريًا</div>
+  </div>
+</section>
+
+<section id="automation">
+  <h2 id="autoHeading">الأوتوميشن للكبار</h2>
+  <div class="card">
+    <span class="badge" id="autoBadge">تطبيقات عملية وأدوات حديثة</span>
+    <p id="autoIntro">تعلّم أتمتة المهام اليومية والمتكررة خطوة بخطوة بدءًا من أساسيات Python والربط البرمجي، وصولًا لأدوات الـ Workflow والـ AI Automation.</p>
+    <h3 id="autoDetailTitle">تفاصيل مراحل الأوتوميشن</h3>
+    <ul id="autoList">
+      <li><strong>تأسيس Python للأوتوميشن:</strong> التعامل مع الملفات والبيانات والنصوص والـ APIs الأساسية لتجهيز السكربتات التلقائية.</li>
+      <li><strong>أوتوميشن عادي بدون AI:</strong> إعداد الـ Triggers، قراءة الإيميلات ومعالجتها تلقائيًا، وإرسال التقارير أو النتائج لبوت تليجرام أو قنوات أخرى.</li>
+      <li><strong>أدوات الأوتوميشن (n8n):</strong> بناء الـ Workflows وربط التطبيقات والخدمات المختلفة بخطوات مرئية ومنطقية واضحة.</li>
+      <li><strong>محاكاة المتصفح والسكرابنج (Playwright):</strong> أتمتة التفاعل مع صفحات الويب، ملء النماذج، وجمع البيانات المنظمة تلقائيًا.</li>
+      <li><strong>AI Automation:</strong> دمج نماذج الذكاء الاصطناعي داخل الـ Workflows لتلخيص المحتوى، تصنيف البيانات، والرد الذكي وتنفيذ المهام المركبة.</li>
+    </ul>
+    <p id="autoDuration"><strong>المدة:</strong> 3 شهور.</p>
+    <div class="price" id="autoPrice">1500 جنيه مصري شهريًا</div>
+  </div>
+</section>
+
+<section id="youtube-channel">
+  <h2 id="ytHeading">قناة اليوتيوب — شروحات الذكاء الاصطناعي</h2>
+  <div class="card">
+    <div class="yt-box">
+      <div>
+        <span class="badge" id="ytBadge">30 فيديو تعليمي في الذكاء الاصطناعي</span>
+        <h3 id="ytTitle">محتوى مرئي مجاني متخصص في الذكاء الاصطناعي</h3>
+        <p id="ytDesc">قسم مستقل خاص بقناة اليوتيوب (30 فيديو تعليمي متخصص في الذكاء الاصطناعي فقط، منفصل عن الكورسات الدراسية للكبار والأطفال والأوتوميشن).</p>
+      </div>
+      <a class="yt-link" id="ytCta" href="https://www.youtube.com/@Brain_Door" target="_blank" rel="noopener noreferrer">زيارة قناة اليوتيوب</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="footer-logo" src="logo.png" alt="Brain Door logo" onerror="this.style.display='none'">
+  <p id="footerPhone">للتواصل والاستفسار اتصل أو راسلنا على واتساب <a href="tel:+201112910029" dir="ltr">01112910029</a> <button type="button" class="copy-btn" id="copyBtn" onclick="copyPhone()">نسخ الرقم</button></p>
+  <p style="margin-top:8px"><a id="footerWa" href="https://wa.me/201112910029" target="_blank" rel="noopener noreferrer">تواصل معنا على واتساب</a></p>
+  <p style="margin-top:8px"><a id="footerYt" href="https://www.youtube.com/@Brain_Door" target="_blank" rel="noopener noreferrer">YouTube: @Brain_Door</a></p>
+  <p style="margin-top:10px;font-size:.92rem;opacity:.85" id="footerBrand">Brain Door — AI Course Academy | مروة محمود</p>
+</footer>
+
+<script>
+const translations = {
+  en: {
+    lang: "en",
+    dir: "ltr",
+    btn: "العربية",
+    pageTitle: "Brain Door — AI Course Academy | Python, AI & Automation Courses",
+    pageDesc: "Brain Door — AI Course Academy with Marwa Mahmoud: Start from scratch with Python in AI for adults, Python for kids, and practical Automation with real projects.",
+    brandName: "Brain Door — AI Course Academy",
+    heroTitle: "Start from Scratch with Python in Coding, AI & Automation",
+    heroDesc: "Every track starts from the fundamentals step by step: Python & AI for adults, fun Python for kids, and hands-on Automation with real projects and a GitHub portfolio.",
+    heroCta: "Contact Us on WhatsApp",
+    heroCall: "Call Now",
+    aboutHeading: "About the Instructor & Brain Door",
+    aboutBadge: "Marwa Mahmoud",
+    aboutSub: "AI & Communications Engineer, Instructor & Quality Assurance (QA) Specialist",
+    aboutText: "<strong>Brain Door — AI Course Academy</strong> offers structured, hands-on tracks led by <strong>Marwa Mahmoud</strong>, an AI and Communications Engineer with practical experience in AI applications and RAG systems, backend development, software quality assurance (QA), and teaching programming, data science, and AI to adults and kids.",
+    pyStartHeading: "Starting from Scratch: Learn Programming with Python",
+    pyStartBadge: "Shared Starting Point",
+    pyStartSub: "A Real Foundation That Unlocks Every Track",
+    pyStartIntro: "Whether your goal is AI, Automation, or building software projects, real progress starts with computer basics and Python from scratch in a clear, practical way.",
+    pyStartList: [
+      "<strong>Computer & File Basics:</strong> Organizing files, command-line essentials, and understanding your coding workspace.",
+      "<strong>Python Fundamentals:</strong> Variables, data types, conditionals, loops, functions, lists, and dictionaries.",
+      "<strong>Logical Problem Solving:</strong> Writing clean code and breaking problems into actionable steps.",
+      "<strong>Intro to Git & GitHub:</strong> Saving code versions, tracking changes, and starting your project portfolio."
+    ],
+    ai1Heading: "Python & AI for Adults – Level 1",
+    ai1Badge: "Zero to Projects",
+    ai1Sub: "From Zero to AI Projects",
+    ai1Intro: "A structured track starting from Python basics up to Data Analysis, Machine Learning, and Deep Learning projects documented on GitHub.",
+    ai1GoalsTitle: "Level Goals",
+    ai1GoalsList: [
+      "Build a solid foundation in Python programming from scratch.",
+      "Understand core concepts of data analysis, machine learning, and neural networks.",
+      "Build hands-on projects and publish them on GitHub with clear README files.",
+      "Prepare for advanced specialization or applying to internships and entry roles."
+    ],
+    ai1ContentTitle: "Curriculum",
+    ai1ContentList: [
+      "<strong>Month 1 – Python & Problem Solving:</strong> Computer & Python basics, conditions & loops, functions & core structures, plus a practical Python project.",
+      "<strong>Month 2 – Data Analysis & Machine Learning:</strong> Cleaning, analyzing, and visualizing data, ML basics, core algorithms & evaluation, plus a real data project.",
+      "<strong>Month 3 – Deep Learning & Neural Networks:</strong> Artificial Neural Networks (ANN), training & tuning models, intro to CNN, plus a Deep Learning project.",
+      "<strong>Month 4 (When Needed) – Advanced Deep Learning:</strong> Sequential & time-series data, RNN & LSTM, a forecasting project, and completing your GitHub portfolio."
+    ],
+    ai1Duration: "<strong>Duration:</strong> 3 to 4 months depending on pace and hands-on practice.",
+    ai1Price: "1500 EGP / month",
+    ai1Note: "Completing the level does not guarantee a job; the goal is a strong technical foundation and real projects to help you apply for internships and jobs.",
+    ai2Heading: "AI for Adults – Level 2 (Specialization)",
+    ai2Badge: "Advanced Specialization",
+    ai2Intro: "After Level 1, choose one of three specialization tracks to build deeper, focused projects.",
+    trackNlpTitle: "NLP – Natural Language",
+    trackNlpList: ["<li>Naive Bayes</li>", "<li>Transformers</li>", "<li>LLMs</li>", "<li>RAG</li>"],
+    trackMlTitle: "Machine Learning",
+    trackMlList: ["<li>Naive Bayes</li>", "<li>ARIMA</li>", "<li>SVM</li>", "<li>Advanced algorithms & deeper evaluation</li>"],
+    trackCvTitle: "Computer Vision",
+    trackCvList: ["<li>Advanced CNN</li>", "<li>U-Net</li>", "<li>VGG</li>", "<li>LeNet</li>"],
+    ai2Duration: "<strong>Duration:</strong> 3 months.",
+    ai2Price: "1500 EGP / month",
+    kidsHeading: "Python for Kids (Ages 8 to 12+)",
+    kidsBadge: "Learn Through Play & Creativity",
+    kidsIntro: "A fun, interactive coding journey starting from scratch and tailored to the child's age and learning pace, built around play, experimentation, and creativity.",
+    kidsDetailTitle: "Track Details",
+    kidsList: [
+      "<strong>Computer Basics:</strong> Navigating files, keyboard and mouse skills, and healthy digital habits.",
+      "<strong>Fun Python Concepts:</strong> Commands, variables, conditions, and loops through kid-friendly examples.",
+      "<strong>Drawing & Coding with Turtle:</strong> Creating colorful geometric shapes and patterns step by step with code.",
+      "<strong>Intro to Pygame:</strong> Moving sprites, controls, and adding simple game logic.",
+      "<strong>HTML Basics & Final Project:</strong> Understanding web page structure and building a mini project combining Python and HTML."
+    ],
+    kidsDuration: "<strong>Duration:</strong> 3 months.",
+    kidsPrice: "1500 EGP / month",
+    autoHeading: "Automation for Adults",
+    autoBadge: "Hands-On & Modern Tools",
+    autoIntro: "Learn to automate repetitive tasks step by step—starting from Python and integration basics up to workflow tools and AI Automation.",
+    autoDetailTitle: "Automation Stages",
+    autoList: [
+      "<strong>Python Foundations for Automation:</strong> Working with files, data, text, and basic APIs to prepare automated scripts.",
+      "<strong>Classic Automation (Without AI):</strong> Setting up triggers, fetching and processing emails automatically, and sending results to a Telegram bot or other channels.",
+      "<strong>Workflow Automation Tools (n8n):</strong> Building workflows and connecting apps and services with clear visual and logical steps.",
+      "<strong>Browser Automation & Scraping (Playwright):</strong> Automating web interactions, filling forms, and collecting structured data automatically.",
+      "<strong>AI Automation:</strong> Integrating AI models inside workflows to summarize content, classify data, reply smartly, and execute multi-step tasks."
+    ],
+    autoDuration: "<strong>Duration:</strong> 3 months.",
+    autoPrice: "1500 EGP / month",
+    ytHeading: "YouTube Channel — AI Tutorials",
+    ytBadge: "30 AI Educational Videos",
+    ytTitle: "Dedicated AI Video Content",
+    ytDesc: "A separate section for the YouTube channel (30 educational videos focused strictly on Artificial Intelligence, separate from adult courses, kids coding, and automation).",
+    ytCta: "Visit YouTube Channel",
+    footerPhone: 'For inquiries, call or message on WhatsApp <a href="tel:+201112910029" dir="ltr">01112910029</a> <button type="button" class="copy-btn" id="copyBtn" onclick="copyPhone()">Copy Number</button>',
+    footerWa: "Contact Us on WhatsApp",
+    footerBrand: "Brain Door — AI Course Academy | Marwa Mahmoud"
+  }
+};
+
+const arBackup = {
+  lang: "ar",
+  dir: "rtl",
+  btn: "English",
+  pageTitle: document.getElementById("pageTitle").textContent,
+  pageDesc: document.getElementById("pageDesc").getAttribute("content"),
+  brandName: document.getElementById("brandName").innerHTML,
+  heroTitle: document.getElementById("heroTitle").innerHTML,
+  heroDesc: document.getElementById("heroDesc").innerHTML,
+  heroCta: document.getElementById("heroCta").innerHTML,
+  heroCall: document.getElementById("heroCall").innerHTML,
+  aboutHeading: document.getElementById("aboutHeading").innerHTML,
+  aboutBadge: document.getElementById("aboutBadge").innerHTML,
+  aboutSub: document.getElementById("aboutSub").innerHTML,
+  aboutText: document.getElementById("aboutText").innerHTML,
+  pyStartHeading: document.getElementById("pyStartHeading").innerHTML,
+  pyStartBadge: document.getElementById("pyStartBadge").innerHTML,
+  pyStartSub: document.getElementById("pyStartSub").innerHTML,
+  pyStartIntro: document.getElementById("pyStartIntro").innerHTML,
+  pyStartList: Array.from(document.getElementById("pyStartList").children).map(li => li.innerHTML),
+  ai1Heading: document.getElementById("ai1Heading").innerHTML,
+  ai1Badge: document.getElementById("ai1Badge").innerHTML,
+  ai1Sub: document.getElementById("ai1Sub").innerHTML,
+  ai1Intro: document.getElementById("ai1Intro").innerHTML,
+  ai1GoalsTitle: document.getElementById("ai1GoalsTitle").innerHTML,
+  ai1GoalsList: Array.from(document.getElementById("ai1GoalsList").children).map(li => li.innerHTML),
+  ai1ContentTitle: document.getElementById("ai1ContentTitle").innerHTML,
+  ai1ContentList: Array.from(document.getElementById("ai1ContentList").children).map(li => li.innerHTML),
+  ai1Duration: document.getElementById("ai1Duration").innerHTML,
+  ai1Price: document.getElementById("ai1Price").innerHTML,
+  ai1Note: document.getElementById("ai1Note").innerHTML,
+  ai2Heading: document.getElementById("ai2Heading").innerHTML,
+  ai2Badge: document.getElementById("ai2Badge").innerHTML,
+  ai2Intro: document.getElementById("ai2Intro").innerHTML,
+  trackNlpTitle: document.getElementById("trackNlpTitle").innerHTML,
+  trackNlpList: Array.from(document.getElementById("trackNlpList").children).map(li => `<li>${li.innerHTML}</li>`),
+  trackMlTitle: document.getElementById("trackMlTitle").innerHTML,
+  trackMlList: Array.from(document.getElementById("trackMlList").children).map(li => `<li>${li.innerHTML}</li>`),
+  trackCvTitle: document.getElementById("trackCvTitle").innerHTML,
+  trackCvList: Array.from(document.getElementById("trackCvList").children).map(li => `<li>${li.innerHTML}</li>`),
+  ai2Duration: document.getElementById("ai2Duration").innerHTML,
+  ai2Price: document.getElementById("ai2Price").innerHTML,
+  kidsHeading: document.getElementById("kidsHeading").innerHTML,
+  kidsBadge: document.getElementById("kidsBadge").innerHTML,
+  kidsIntro: document.getElementById("kidsIntro").innerHTML,
+  kidsDetailTitle: document.getElementById("kidsDetailTitle").innerHTML,
+  kidsList: Array.from(document.getElementById("kidsList").children).map(li => li.innerHTML),
+  kidsDuration: document.getElementById("kidsDuration").innerHTML,
+  kidsPrice: document.getElementById("kidsPrice").innerHTML,
+  autoHeading: document.getElementById("autoHeading").innerHTML,
+  autoBadge: document.getElementById("autoBadge").innerHTML,
+  autoIntro: document.getElementById("autoIntro").innerHTML,
+  autoDetailTitle: document.getElementById("autoDetailTitle").innerHTML,
+  autoList: Array.from(document.getElementById("autoList").children).map(li => li.innerHTML),
+  autoDuration: document.getElementById("autoDuration").innerHTML,
+  autoPrice: document.getElementById("autoPrice").innerHTML,
+  ytHeading: document.getElementById("ytHeading").innerHTML,
+  ytBadge: document.getElementById("ytBadge").innerHTML,
+  ytTitle: document.getElementById("ytTitle").innerHTML,
+  ytDesc: document.getElementById("ytDesc").innerHTML,
+  ytCta: document.getElementById("ytCta").innerHTML,
+  footerPhone: document.getElementById("footerPhone").innerHTML,
+  footerWa: document.getElementById("footerWa").innerHTML,
+  footerBrand: document.getElementById("footerBrand").innerHTML
+};
+
+function setListItems(ulId, items) {
+  const ul = document.getElementById(ulId);
+  ul.innerHTML = items.map(item => item.startsWith("<li>") ? item : `<li>${item}</li>`).join("");
+}
+
+function applyLang(data) {
+  document.documentElement.lang = data.lang;
+  document.documentElement.dir = data.dir;
+  document.getElementById("langToggle").textContent = data.btn;
+  document.getElementById("pageTitle").textContent = data.pageTitle;
+  document.getElementById("pageDesc").setAttribute("content", data.pageDesc);
+
+  const ids = [
+    "brandName", "heroTitle", "heroDesc", "heroCta", "heroCall",
+    "aboutHeading", "aboutBadge", "aboutSub", "aboutText",
+    "pyStartHeading", "pyStartBadge", "pyStartSub", "pyStartIntro",
+    "ai1Heading", "ai1Badge", "ai1Sub", "ai1Intro", "ai1GoalsTitle", "ai1ContentTitle",
+    "ai1Duration", "ai1Price", "ai1Note",
+    "ai2Heading", "ai2Badge", "ai2Intro", "trackNlpTitle", "trackMlTitle", "trackCvTitle",
+    "ai2Duration", "ai2Price",
+    "kidsHeading", "kidsBadge", "kidsIntro", "kidsDetailTitle", "kidsDuration", "kidsPrice",
+    "autoHeading", "autoBadge", "autoIntro", "autoDetailTitle", "autoDuration", "autoPrice",
+    "ytHeading", "ytBadge", "ytTitle", "ytDesc", "ytCta",
+    "footerPhone", "footerWa", "footerBrand"
+  ];
+  ids.forEach(id => {
+    if (data[id] !== undefined) document.getElementById(id).innerHTML = data[id];
+  });
+
+  setListItems("pyStartList", data.pyStartList);
+  setListItems("ai1GoalsList", data.ai1GoalsList);
+  setListItems("ai1ContentList", data.ai1ContentList);
+  setListItems("trackNlpList", data.trackNlpList);
+  setListItems("trackMlList", data.trackMlList);
+  setListItems("trackCvList", data.trackCvList);
+  setListItems("kidsList", data.kidsList);
+  setListItems("autoList", data.autoList);
+}
+
+function toggleLanguage() {
+  const currentLang = document.documentElement.lang;
+  applyLang(currentLang === "ar" ? translations.en : arBackup);
+}
+
+function copyPhone() {
+  const num = "01112910029";
+  const btn = document.getElementById("copyBtn");
+  const isEn = document.documentElement.lang === "en";
+  const original = isEn ? "Copy Number" : "نسخ الرقم";
+  const done = isEn ? "Copied!" : "تم النسخ";
+
+  function showDone() {
+    if (!btn) return;
+    btn.textContent = done;
+    setTimeout(() => { btn.textContent = original; }, 2000);
+  }
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(num).then(showDone).catch(fallbackCopy);
+  } else {
+    fallbackCopy();
+  }
+
+  function fallbackCopy() {
+    const ta = document.createElement("textarea");
+    ta.value = num;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); showDone(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+}
+</script>
+
+</body>
+</html>
